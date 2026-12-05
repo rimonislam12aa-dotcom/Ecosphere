@@ -1,0 +1,6 @@
+{
+  "name": "EcoSphere",
+  "description": "An advanced 3D auto-play virtual terrarium featuring a stylized floating island, central living tree with watering and health mechanics, dynamic day-night cycle, real-time weather simulation, positional audio, and realistic ecosystem animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
